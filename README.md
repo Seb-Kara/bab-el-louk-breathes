@@ -103,7 +103,9 @@ Six steps from the first opening spiral to the chosen rule (F12n), then three va
 
 [`grasshopper/bab-el-louk-breathes.gh`](grasshopper/bab-el-louk-breathes.gh): Rhino 8, native Grasshopper components only.
 
-The south short side was modelled by hand and is kept apart in its own group. The definition reads its guide geometry from the Rhino model, which is not included here because of its size. It is shared to show how the logic is built and does not run on its own.
+The south short side was modelled by hand and is kept apart in its own group. The guide geometry is saved inside the file, so it opens and runs in Rhino 8 without the Rhino model, which is not included because of its size.
+
+[`bab-el-louk-breathes-easing.gh`](grasshopper/bab-el-louk-breathes-easing.gh) is the same definition with a list for swapping the easing curves. The [lessons](lessons/README.md) break it into small files, each with an animation.
 
 ## Tools
 
