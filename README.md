@@ -11,6 +11,8 @@ Sebastian Karagozlu · Complex Forming final, IAAC 2026–2027 · Faculty: Hesha
 - **Proposal:** replace the roof with pleated textile **skins** and bronze **gills** that filter light and become stairs.
 - **Result:** one definition generates 97 skin surfaces, 2,985 gill elements and 1,692 ties. A ray-traced sun study informed the values: direct sun reaches 1.7 % of the walkway in summer and 7.5 % in winter.
 
+**How each part works:** [short animated lessons](lessons/README.md), one per part, each with a small Grasshopper file, plus [the curves and rules](lessons/curves.md) on one page.
+
 ![The concept: guides, gills, skins, ties and the assembled module](images/03-concept.jpg)
 
 ## How it is built
@@ -68,7 +70,7 @@ The Grasshopper definition is grouped the same way. Each part below has its own 
 ## 4 · Pleats and ties
 
 **In:** the skin surfaces.
-**Does:** folds each skin into level pleats every 0.36 m, 0.10 m deep, and runs ties from the folds to the structure.
+**Does:** cuts each skin at levels every 0.18 m and pushes every second one out 0.10 m, so there is a fold every 0.36 m. Then it runs ties from the folds to the structure.
 **Out:** pleated skins and ties, which also shape the stalls.
 
 <img src="images/step-ties.png" width="520" alt="Pleated skins held by ties">

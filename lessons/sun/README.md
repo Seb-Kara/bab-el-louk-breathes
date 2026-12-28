@@ -2,7 +2,9 @@
 
 > **Takeaway:** from each point on the floor, look toward the sun. If the cover is in the way, the point is in shade.
 
-![Sun and shade on the floor at four winter hours](sun-hours.gif)
+![Rays from the floor toward the sun at four winter hours, and the shade they give](sun-hours.gif)
+
+The 3D view draws a few of the rays. The plan uses every point.
 
 [`sun.gh`](sun.gh)
 
